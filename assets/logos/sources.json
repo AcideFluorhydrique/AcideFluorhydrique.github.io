@@ -1,0 +1,87 @@
+{
+  "forkray": {
+    "source": "https://raw.githubusercontent.com/AcideFluorhydrique/v2rayNG/refs/heads/master/fastlane/metadata/android/en-US/images/icon.png",
+    "file": "forkray.png",
+    "project": "Forkray"
+  },
+  "chromium-fdroid": {
+    "source": "https://www.chromium.org/_assets/icon-chromium-96.png",
+    "file": "chromium-fdroid.png",
+    "project": "Chromium Fdroid"
+  },
+  "chromium-vanilla": {
+    "source": "https://www.chromium.org/_assets/icon-chromium-96.png",
+    "file": "chromium-vanilla.png",
+    "project": "Chromium Vanilla"
+  },
+  "firefox-fenix": {
+    "source": "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/mobile/android/fenix/app/src/debug/ic_launcher-web.webp",
+    "file": "firefox-fenix.png",
+    "project": "Firefox Fenix"
+  },
+  "the-last-carrot": {
+    "source": "https://raw.githubusercontent.com/AcideFluorhydrique/carrot/main/fastlane/metadata/android/en-US/images/icon.png",
+    "file": "the-last-carrot.png",
+    "project": "The Last Carrot"
+  },
+  "guandan": {
+    "source": "https://codeberg.org/lanticy/guandan/raw/branch/main/fastlane/metadata/android/en-US/images/icon.png",
+    "file": "guandan.png",
+    "project": "Guandan"
+  },
+  "gemini-assist": {
+    "source": "https://raw.githubusercontent.com/AcideFluorhydrique/geminiAssist/main/fastlane/metadata/android/en-US/images/icon.png",
+    "file": "gemini-assist.png",
+    "project": "geminiAssist"
+  },
+  "mapconquer": {
+    "source": "https://raw.githubusercontent.com/AcideFluorhydrique/AcideFluorhydrique/main/assets/mapconquer.png",
+    "file": "mapconquer.png",
+    "project": "MapConquer"
+  },
+  "voice-memos": {
+    "source": "https://raw.githubusercontent.com/AcideFluorhydrique/AcideFluorhydrique/main/assets/voicememos.png",
+    "file": "voice-memos.png",
+    "project": "Voice Memos"
+  },
+  "encdns": {
+    "source": "https://codeberg.org/lanticy/encdns/raw/branch/main/fastlane/metadata/android/en-US/images/icon.png",
+    "file": "encdns.png",
+    "project": "EncDNS"
+  },
+  "twitter-ip-region-display": {
+    "source": "https://addons.mozilla.org/user-media/addon_icons/2958/2958649-64.png",
+    "file": "twitter-ip-region-display.png",
+    "project": "Twitter IP Region Display"
+  },
+  "chrome-simulator": {
+    "source": "https://codeberg.org/lanticy/Chrome-Simulator/raw/branch/main/assets/icon-128.png",
+    "file": "chrome-simulator.png",
+    "project": "Chrome Simulator"
+  },
+  "zlib-url-finder": {
+    "source": "https://raw.githubusercontent.com/AcideFluorhydrique/AcideFluorhydrique/main/assets/zlib-finder.png",
+    "file": "zlib-url-finder.png",
+    "project": "z-Ιiβrαrγ URL Finder"
+  },
+  "cblock-origin": {
+    "source": "https://codeberg.org/lanticy/cBlock/raw/branch/main/img/icon_64.png",
+    "file": "cblock-origin.png",
+    "project": "cBlock X"
+  },
+  "doh-proxy-pro": {
+    "source": "https://developers.cloudflare.com/_astro/logo.te5VL_aD.svg",
+    "file": "doh-proxy-pro.png",
+    "project": "DoH Proxy Pro"
+  },
+  "google-proxy": {
+    "source": "https://www.google.co.nz/favicon.ico",
+    "file": "google-proxy.png",
+    "project": "Google Proxy"
+  },
+  "blog": {
+    "source": "https://blog.lanticy.dpdns.org/assets/images/austrian-school-crest.png",
+    "file": "blog.png",
+    "project": "Blog"
+  }
+}

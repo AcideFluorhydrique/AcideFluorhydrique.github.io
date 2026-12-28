@@ -1,6 +1,4 @@
-https://AcideFluorhydrique.github.io/index.html
-https://AcideFluorhydrique.github.io/publications.html
-https://AcideFluorhydrique.github.io/poems.html
-https://AcideFluorhydrique.github.io/languages.html
-https://AcideFluorhydrique.github.io/ja.html
-
+https://AcideFluorhydrique.github.io/
+https://AcideFluorhydrique.github.io/zh/
+https://AcideFluorhydrique.github.io/fr/
+https://AcideFluorhydrique.github.io/ja/
