@@ -1,0 +1,31 @@
+name: Sync to pages repo
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+name: Mirror into AcideFluorhydrique/pages
+env:
+  SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
+run: |
+  set -e
+
+  # Drop this repo's git metadata and workflow files so they
+  # don't get copied into the target repo.
+  rm -rf .git .github
+
+          git init -b main
+          git config user.name "AcideFluorhydrique"
+          git config user.email "139669368+AcideFluorhydrique@users.noreply.github.com"
+          git add -A
+          git commit -m "Sync from AcideFluorhydrique@${GITHUB_SHA::7}"
+          git push --force \
+            "https://x-access-token:${SYNC_TOKEN}@github.com/AcideFluorhydrique/pages.git" main
