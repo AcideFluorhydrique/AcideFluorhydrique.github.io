@@ -12,16 +12,14 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
 
-name: Mirror into AcideFluorhydrique/pages
-env:
-  SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
-run: |
-  set -e
-
-  # Drop this repo's git metadata and workflow files so they
-  # don't get copied into the target repo.
-  rm -rf .git .github
-
+      - name: Mirror into AcideFluorhydrique/pages
+        env:
+          SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
+        run: |
+          set -e
+          # Drop this repo's git metadata and workflow files so they
+          # don't get copied into the target repo.
+          rm -rf .git .github
           git init -b main
           git config user.name "AcideFluorhydrique"
           git config user.email "139669368+AcideFluorhydrique@users.noreply.github.com"
